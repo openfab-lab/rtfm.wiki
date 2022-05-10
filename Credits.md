@@ -3,5 +3,5 @@
 | Nico      | 7802         | 5317         | 579    | 324    | 38     | 10     | 1534   | his [lootcrate](https://github.com/nicolasdb/lootcrate)
 | Navid     | todo         | todo         |        |        |        |        |        |
 | Mathieu   | 0            | 0            |        |        |        |        |        |
-| Phil      | 10           | 10           |        |        |        |        |        |
+| Phil      | 10           | 4            | 6      |        |        |        |        |
 | David     | 30           | 30           |        |        |        |        |        |
