@@ -4,4 +4,4 @@
 | Navid     | todo         | todo         |        |        |        |        |        |
 | Mathieu   | 0            | 0            |        |        |        |        |        |
 | Phil      | 10           | 4            | 6      |        |        |        |        |
-| David     | 30           | 30           |        |        |        |        |        |
+| David     | 30           | 0            | 30     |        |        |        |        |
